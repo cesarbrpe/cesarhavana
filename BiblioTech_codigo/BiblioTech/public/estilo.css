@@ -1,0 +1,6 @@
+body { background: #f5f6f8; color: #243444; }
+.navbar a:not(.navbar-brand) { color: #e9ecef; text-decoration: none; }
+.card { border: 1px solid #e2e6eb; border-radius: 12px; }
+.auth { max-width: 420px; }
+.form-card { max-width: 650px; }
+.table th, .table td { padding: 14px; }
